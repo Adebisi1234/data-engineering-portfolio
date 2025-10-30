@@ -33,10 +33,10 @@ const projects: Omit<ProjectType, "id">[] = [
   },
   {
     name: "Real-Time Anomaly Detection Pipeline",
-    github: "https://github.com/adebisi1234/anomaly-detection-pipeline",
+    github: "https://github.com/Adebisi1234/Real-Time-Fraud-Detection",
     desc: "A production-ready, serverless fraud detection system built on AWS that processes millions of transactions per second using streaming analytics and machine learning-inspired anomaly detection rules.",
     tools:
-      "Python • Grafana • Apache Flink • Terraform • AWS Lambda • Kinesis Data Analytics • Opensearch",
+      "Python • Apache Flink • Terraform • AWS Lambda • Kinesis Data Analytics • Opensearch",
     features: [
       "Serverless Architecture - Zero server management, infinite scalability",
       "Real-Time Processing - Sub-second latency from ingestion to alert",
@@ -44,12 +44,11 @@ const projects: Omit<ProjectType, "id">[] = [
       "Infrastructure as Code - Fully automated deployment with Terraform",
       "Production-Ready - Monitoring, alerting, and cost optimization built-in",
     ],
-    link: "https://www.npmjs.com/package/sweet-server",
+    link: "",
     images: [
-      "sweet-server.jpg",
-      "https://res.cloudinary.com/de4vooekftest/image/upload/f_auto,q_auto/fz10z5ohpbrjvnqnw3r2",
-      "https://res.cloudinary.com/de4vooekftest/image/upload/f_auto,q_auto/frcf4wbe3ymclaqh2mf6",
-      "https://res.cloudinary.com/de4vooekftest/image/upload/f_auto,q_auto/sj6dp67gxf82nq5vnbhw",
+      "https://res.cloudinary.com/de4vooekftest/image/upload/v1761856167/Screenshot_From_2025-10-30_19-41-01_a4wb2k.png",
+      "https://res.cloudinary.com/de4vooekftest/image/upload/v1761856168/Screenshot_From_2025-10-30_19-41-10_jylrm3.png",
+      "https://res.cloudinary.com/de4vooekftest/image/upload/v1761856141/Screenshot_From_2025-10-30_21-15-06_wfw84r.png",
     ],
     video:
       "https://res.cloudinary.com/de4vooekftest/video/upload/f_auto:video,q_auto/v1732484287/dvlju0dxwwm6qkgp5nkk.mp4",
