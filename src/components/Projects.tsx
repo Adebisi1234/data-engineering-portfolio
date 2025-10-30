@@ -2,37 +2,6 @@ import ProjectComp, { ProjectType } from "./projects/ProjectComp";
 
 const projects: Omit<ProjectType, "id">[] = [
   {
-    name: "Blackboard",
-    github: "https://github.com/adebisi1234/blackboard",
-    desc: "A very fast, collaborative and efficient drawing board",
-    tools: "React • ws • zustand",
-    features: [
-      "Freehand to Shape - Using ML",
-      "Real-time Collaboration",
-      "Save to Image",
-      "Zoom and Minimap",
-      "Persistency",
-      "Easy customization",
-      "Available as a browser extension",
-    ],
-    link: "https://tobiloba.me/blackboard",
-    images: [
-      "https://res.cloudinary.com/de4vooekftest/image/upload/f_auto,q_auto/v1718851607/blackboard_screenshot1_g4trqc.jpg",
-      "https://res.cloudinary.com/de4vooekftest/image/upload/f_auto,q_auto/v1718851606/blackboard_screenshot2_ros5lz.jpg",
-      "https://res.cloudinary.com/de4vooekftest/image/upload/f_auto,q_auto/v1718851605/blackboard_screenshot3_blregp.jpg",
-      "https://res.cloudinary.com/de4vooekftest/image/upload/f_auto,q_auto/v1718851631/blackboard_screenshot4_ah2bbt.jpg",
-      "https://res.cloudinary.com/de4vooekftest/image/upload/f_auto,q_auto/v1718851629/blackboard_screenshot5_fxj963.jpg",
-    ],
-    video:
-      "https://res.cloudinary.com/de4vooekftest/video/upload/f_auto:video,q_auto/v1718852902/blackboard_showcase_a7ukkl.mp4",
-    badges: [
-      { name: "ML", bg: "#7f1d1d", color: "#ffffff" },
-      { name: "Web", color: "#ffffff", bg: "#065f46" },
-      { name: "Real-time", color: "#ffffff", bg: "#b91c1c" },
-      { name: "Canvas", color: "#000000", bg: "#f59e0b" },
-    ],
-  },
-  {
     name: "Serverless E-commerce Data & Analytics Pipeline",
     github: "",
     desc: "A fully automated, serverless data pipeline built on AWS to process raw e-commerce data and power a business intelligence dashboard.",
@@ -63,6 +32,35 @@ const projects: Omit<ProjectType, "id">[] = [
     ],
   },
   {
+    name: "Real-Time Anomaly Detection Pipeline",
+    github: "https://github.com/adebisi1234/anomaly-detection-pipeline",
+    desc: "A production-ready, serverless fraud detection system built on AWS that processes millions of transactions per second using streaming analytics and machine learning-inspired anomaly detection rules.",
+    tools:
+      "Python • Grafana • Apache Flink • Terraform • AWS Lambda • Kinesis Data Analytics • Opensearch",
+    features: [
+      "Serverless Architecture - Zero server management, infinite scalability",
+      "Real-Time Processing - Sub-second latency from ingestion to alert",
+      "Stateful Analytics - Complex per-user behavior tracking using Apache Flink",
+      "Infrastructure as Code - Fully automated deployment with Terraform",
+      "Production-Ready - Monitoring, alerting, and cost optimization built-in",
+    ],
+    link: "https://www.npmjs.com/package/sweet-server",
+    images: [
+      "sweet-server.jpg",
+      "https://res.cloudinary.com/de4vooekftest/image/upload/f_auto,q_auto/fz10z5ohpbrjvnqnw3r2",
+      "https://res.cloudinary.com/de4vooekftest/image/upload/f_auto,q_auto/frcf4wbe3ymclaqh2mf6",
+      "https://res.cloudinary.com/de4vooekftest/image/upload/f_auto,q_auto/sj6dp67gxf82nq5vnbhw",
+    ],
+    video:
+      "https://res.cloudinary.com/de4vooekftest/video/upload/f_auto:video,q_auto/v1732484287/dvlju0dxwwm6qkgp5nkk.mp4",
+    badges: [
+      { name: "Data", color: "#ffffff", bg: "#0d9488" },
+      { name: "AWS", color: "#000000", bg: "#fbbf24" },
+      { name: "ETL", color: "#ffffff", bg: "#4f46e5" },
+      { name: "Analytics", color: "#ffffff", bg: "#7c3aed" },
+    ],
+  },
+  {
     name: "Sweet Server",
     github: "https://github.com/adebisi1234/sserver",
     desc: "A simple static web server. Supports HMR, Made to be used mostly locally",
@@ -73,7 +71,6 @@ const projects: Omit<ProjectType, "id">[] = [
       "Automatic compression of files - gzip",
       "Cleanup of side-effects before invalidation of modules",
       "Supports multiple ports - Tries new port if provided one isn't available",
-      "Supports setting options as global",
     ],
     link: "https://www.npmjs.com/package/sweet-server",
     images: [

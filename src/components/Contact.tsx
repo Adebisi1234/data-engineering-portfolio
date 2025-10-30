@@ -12,7 +12,7 @@ export default function Contact() {
           aria-label="Link to my Resume"
         >
           <button
-            className="flex py-4 pl-12 pr-16 text-sm border border-gray-700 rounded-xl bg-darkBgXl"
+            className="flex py-4 pl-12 pr-12 text-sm border border-gray-700 rounded-xl card"
             aria-label="Resume"
           >
             Resume
@@ -25,7 +25,7 @@ export default function Contact() {
           aria-label="Link to my Email"
         >
           <button
-            className="flex py-4 pl-12 pr-16 text-sm border border-gray-700 rounded-xl bg-darkBgXl"
+            className="flex py-4 pl-12 pr-12 text-sm border border-gray-700 rounded-xl card"
             aria-label="Email"
           >
             Email
@@ -38,7 +38,7 @@ export default function Contact() {
           aria-label="Link to my Github"
         >
           <button
-            className="flex py-4 pl-12 pr-16 text-sm border border-gray-700 rounded-xl bg-darkBgXl"
+            className="flex py-4 pl-12 pr-12 text-sm border border-gray-700 rounded-xl card"
             aria-label="Github"
           >
             Github
@@ -51,7 +51,7 @@ export default function Contact() {
           aria-label="Link to my LinkedIn"
         >
           <button
-            className="flex py-4 pl-12 pr-16 text-sm border border-gray-700 rounded-xl bg-darkBgXl"
+            className="flex py-4 pl-12 pr-12 text-sm border border-gray-700 rounded-xl card"
             aria-label="LinkedIn"
           >
             LinkedIn
@@ -64,7 +64,7 @@ export default function Contact() {
           aria-label="Tel. Link to my Number"
         >
           <button
-            className="flex py-4 pl-12 pr-16 text-sm border border-gray-700 rounded-xl bg-darkBgXl"
+            className="flex py-4 pl-12 pr-12 text-sm border border-gray-700 rounded-xl card"
             aria-label="Tel. Number"
           >
             Tel. Number

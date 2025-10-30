@@ -32,7 +32,11 @@ export default function Certifications() {
       </h2>
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
         {certifications.map((cert) => (
-          <a href={cert.href} className="rounded-lg p-4 shadow">
+          <a
+            href={cert.href}
+            className="rounded-lg p-4 shadow"
+            key={cert.title}
+          >
             <img
               src={cert.src}
               className="w-full h-auto aspect-square"

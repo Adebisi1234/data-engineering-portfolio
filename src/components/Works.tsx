@@ -3,46 +3,15 @@ import Hr from "./Hr";
 
 const experiences = [
   {
-    name: "The Valley",
-    position: "Software Developer",
-    date: "Jun 2024 - Jan 2025",
-    points: [
-      "Built the site's SEO-friendly blog with 100% audit score on lighthouse & pagespeed.web.dev",
-      "Increase the app's loading speed by 90% using code-splitting",
-      "Built the site-wide search feature using Typesense",
-      "Launched a email feature that's used to onboard new users",
-      "Worked on a user / company profile for the app",
-    ],
-    technologies: [
-      "React",
-      "Nextjs",
-      "Node",
-      "AdonisJs",
-      "MySql",
-      "Typesense",
-      "SendGrid",
-      "Javascript",
-      "TypeScript",
-      "styled-components",
-      "Tailwind",
-      "Storybook",
-      "CSS",
-      "Sass",
-      "Jest",
-    ],
-    img: "thevalley.jpg",
-    url: "",
-  },
-  {
     name: "Ticksevent",
     position: "Software Developer",
     date: "April 2024 - May 2024",
 
     points: [
-      "Built the entire back-end of the event management platform",
-      "Integrated Paystack for payment processing",
-      "Built the ML model for Discovering user-related Events",
-      "Built the QR code generation components for tickets",
+      "Engineered the complete backend infrastructure on AWS, managing the entire data flow and processing for all application features.",
+      "Developed and deployed an ML model to analyze user data and generate personalized event recommendations.",
+      "Processed real-time payment data by integrating the Paystack API to handle all financial transactions.",
+      "Managed event and user data in MongoDB, including generating unique QR code identifiers for tickets.",
     ],
     technologies: [
       "React",
@@ -59,6 +28,35 @@ const experiences = [
     ],
     img: "ticks.jpg",
     url: "https://tickevents.com",
+  },
+  {
+    name: "The Valley",
+    position: "Software Developer",
+    date: "Jun 2024 - Jan 2025",
+    points: [
+      "Implemented a high-performance, site-wide search feature using Typesense, responsible for indexing and retrieving content data efficiently.",
+      "Developed user and company profile systems, managing structured user data and relationships in MySQL.",
+      "Optimized application performance and data delivery, increasing loading speed by 90% through code-splitting",
+      "Engineered an SEO-friendly blog, achieving a 100% Lighthouse audit score",
+    ],
+    technologies: [
+      "React",
+      "Nextjs",
+      "Node",
+      "AdonisJs",
+      "MySql",
+      "Typesense",
+      "SendGrid",
+      "TypeScript",
+      "styled-components",
+      "Tailwind",
+      "Storybook",
+      "CSS",
+      "Sass",
+      "Jest",
+    ],
+    img: "thevalley.jpg",
+    url: "",
   },
 ];
 
@@ -89,7 +87,9 @@ const experiencesComp = experiences.map((experience, i) => {
 
               <ul className="mb-6 text-base font-semibold">
                 {experience.points.map((point, i) => (
-                  <li key={i}>{point}</li>
+                  <li key={i} className="mb-3">
+                    {point}
+                  </li>
                 ))}
               </ul>
             </div>

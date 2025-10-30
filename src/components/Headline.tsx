@@ -7,7 +7,7 @@ export default function Headline() {
       <p className="text-base font-bold text-pretty ">Hello, I'm</p>
       <p className="text-lg font-bold text-pretty">Tobiloba Isaiah Adebisi</p>
       <h1 className="mt-2 text-4xl font-bold tracking-wide lg:text-7xl text-textGold">
-        A Software Engineer (Data)
+        Data Engineer
       </h1>
       <div className="flex items-center justify-center my-10 size-fit">
         <img
@@ -18,12 +18,14 @@ export default function Headline() {
       </div>
       <div className="flex flex-col flex-wrap text-sm font-semibold sm:text-base xl:text-lg">
         <p>
-          An AWS Certified Data Engineer with a strong background in web
-          development and product design. I specialize in building scalable,
-          end-to-end data pipelines on the cloud, transforming raw data into
-          actionable insights. My unique skill set allows me to not only
-          architect robust data solutions but also to understand the end-user's
-          needs for clear and effective data presentation.
+          I am an AWS Certified Data Engineer focused on architecting and
+          building scalable, end-to-end data pipelines on the cloud. I
+          specialize in transforming raw, complex data streams into structured,
+          query-ready formats that power actionable business insights. My
+          expertise lies in data modeling, ETL/ELT workflow orchestration, and
+          data warehouse optimization. I am passionate about building robust,
+          efficient, and cost-effective data solutions that serve as the
+          reliable foundation for analytics and machine learning applications.
         </p>
       </div>
     </main>

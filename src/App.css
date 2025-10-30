@@ -61,6 +61,33 @@ a {
   }
 }
 
-button:hover {
-  background-color: #866504;
+.tag {
+  display: inline-block;
+  background-color: #26272a;
+  color: #9ca3af;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.card {
+  background-color: #1f2023;
+  border: 1px solid #374151;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  color: #fff0c5;
+}
+.card a {
+  color: #3b82f6;
+}
+.card a:hover {
+  text-decoration: underline;
 }
