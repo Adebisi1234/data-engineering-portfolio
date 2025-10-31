@@ -51,7 +51,7 @@ const projects: Omit<ProjectType, "id">[] = [
       "https://res.cloudinary.com/de4vooekftest/image/upload/v1761856141/Screenshot_From_2025-10-30_21-15-06_wfw84r.png",
     ],
     video:
-      "https://res.cloudinary.com/de4vooekftest/video/upload/f_auto:video,q_auto/v1732484287/dvlju0dxwwm6qkgp5nkk.mp4",
+      "https://res.cloudinary.com/de4vooekftest/video/upload/v1761904046/real_time_fraud_detection_ywtmfg.mp4",
     badges: [
       { name: "Data", color: "#ffffff", bg: "#0d9488" },
       { name: "AWS", color: "#000000", bg: "#fbbf24" },
